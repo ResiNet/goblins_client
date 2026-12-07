@@ -27,7 +27,7 @@ class HandTray extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const height = _cardWidth * CardView.aspect;
+    final height = _cardWidth * CardView.aspect;
     return Material(
       elevation: 10,
       color: Theme.of(context).colorScheme.surfaceContainer,

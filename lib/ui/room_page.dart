@@ -1,151 +1,175 @@
+import 'dart:async';
+
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../game/game_controller.dart';
 import '../protocol/models.dart';
 import '../transport/game_transport.dart';
+import 'game_over_view.dart';
+import 'game_view.dart';
+import 'lobby_view.dart';
+import 'widgets/game_widgets.dart';
 
-class RoomPage extends StatelessWidget {
+/// Contenedor: banner de conexión + vista según el estado de la sala.
+class RoomPage extends StatefulWidget {
   const RoomPage({super.key, required this.controller});
   final GameController controller;
+  @override
+  State<RoomPage> createState() => _RoomPageState();
+}
 
-  GameController get c => controller;
+class _RoomPageState extends State<RoomPage> {
+  GameController get c => widget.controller;
+  StreamSubscription<String>? _notices;
+  String? _prevState;
+  bool _roleDialogPending = false;
+  bool _roleDialogOpen = false;
+  bool _wasMyTurn = false;
 
-  void _report(BuildContext context, Ack ack) {
-    if (!ack.ok) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(ack.errorMessage ?? ack.errorCode ?? 'Error')),
-      );
+  @override
+  void initState() {
+    super.initState();
+    _notices = c.notices.listen((msg) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(content: Text(msg), duration: const Duration(seconds: 3)));
+    });
+    c.addListener(_onChange);
+  }
+
+  @override
+  void dispose() {
+    c.removeListener(_onChange);
+    _notices?.cancel();
+    super.dispose();
+  }
+
+  /// Al pasar la sala a "started" en ESTA sesión, muestra tu rol y lo confirma.
+  /// (Si reentras a mitad de partida no se repite.)
+  void _onChange() {
+    // Vibración corta cuando te toca jugar (solo de día y con la partida en curso).
+    final g = c.room?.game;
+    final myTurn = c.room?.state == 'started' &&
+        g != null &&
+        g.winner == null &&
+        !g.isNight &&
+        c.isMyTurn;
+    if (myTurn && !_wasMyTurn) HapticFeedback.heavyImpact();
+    _wasMyTurn = myTurn;
+
+    final state = c.room?.state;
+    if (state != null && state != _prevState) {
+      if (state == 'started' && _prevState != null) _roleDialogPending = true;
+      _prevState = state;
+    }
+    if (_roleDialogPending && !_roleDialogOpen && c.me?.role != null && mounted) {
+      _roleDialogPending = false;
+      _roleDialogOpen = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) => _showRole());
     }
   }
 
-  Future<void> _play(BuildContext context, int index, RoomState room) async {
-    final target = await showDialog<String?>(
+  Future<void> _showRole() async {
+    if (!mounted) return;
+    final me = c.me;
+    final room = c.room;
+    if (me == null || room == null) {
+      _roleDialogOpen = false;
+      return;
+    }
+    final mates = [for (final id in me.goblinTeammateIds) room.nameOf(id)];
+    await showDialog<void>(
       context: context,
-      builder: (ctx) => SimpleDialog(title: const Text('Objetivo'), children: [
-        SimpleDialogOption(
-          onPressed: () => Navigator.pop(ctx, null),
-          child: const Text('Sin objetivo'),
-        ),
-        for (final p in room.players.where((p) => !p.eliminated))
-          SimpleDialogOption(
-            onPressed: () => Navigator.pop(ctx, p.id),
-            child: Text(p.username),
-          ),
-      ]),
+      barrierDismissible: false,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Tu rol'),
+        content: Column(mainAxisSize: MainAxisSize.min, children: [
+          RoleBadge(me.role, size: 72),
+          const SizedBox(height: 8),
+          Text(me.isGoblin ? 'Eres un GOBLIN' : 'Eres un HÉROE',
+              style: Theme.of(ctx).textTheme.titleLarge),
+          if (me.isGoblin && mates.isNotEmpty) Text('Compañeros: ${mates.join(', ')}'),
+        ]),
+        actions: [
+          FilledButton(onPressed: () => Navigator.pop(ctx), child: const Text('Entendido')),
+        ],
+      ),
     );
-    if (!context.mounted) return;
-    _report(context, await c.playCard(index, target));
+    _roleDialogOpen = false;
+    if (!mounted) return;
+    await runAction(context, c.acknowledgeRole);
   }
 
   @override
   Widget build(BuildContext context) {
-    final room = c.room;
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(c.session?.code ?? ''),
-        actions: [
-          IconButton(
-            tooltip: 'Olvidar partida en este dispositivo',
-            icon: const Icon(Icons.logout),
-            onPressed: () => c.forgetSession(),
-          ),
-        ],
-      ),
-      body: Column(children: [
-        if (c.link != LinkStatus.connected)
-          Material(
-            color: Colors.amber.shade800,
-            child: const Column(children: [
-              LinearProgressIndicator(),
-              Padding(
-                padding: EdgeInsets.all(8),
-                child: Text('Sin conexión — reconectando a tu partida…'),
+    return ListenableBuilder(
+      listenable: c,
+      builder: (context, _) {
+        final room = c.room;
+        return Scaffold(
+          appBar: AppBar(
+            title: Text(c.session?.code ?? ''),
+            actions: [
+              if (c.me?.role != null)
+                Padding(
+                  padding: const EdgeInsets.only(right: 4),
+                  child: RoleBadge(c.me?.role, size: 26),
+                ),
+              IconButton(
+                tooltip: 'Salir de la partida',
+                icon: const Icon(Icons.logout),
+                onPressed: () => _confirmLeave(context),
               ),
-            ]),
+            ],
           ),
-        Expanded(
-          child: room == null
-              ? const Center(child: CircularProgressIndicator())
-              : _body(context, room),
-        ),
-      ]),
+          body: Column(children: [
+            if (c.link != LinkStatus.connected)
+              Material(
+                color: Colors.amber.shade800,
+                child: const Column(children: [
+                  LinearProgressIndicator(),
+                  Padding(
+                    padding: EdgeInsets.all(8),
+                    child: Text('Sin conexión — reconectando a tu partida…'),
+                  ),
+                ]),
+              ),
+            Expanded(child: room == null ? _loading() : _byState(room)),
+          ]),
+        );
+      },
     );
   }
 
-  Widget _body(BuildContext context, RoomState room) {
-    final myId = c.session?.playerId;
-    final game = room.game;
-    final me = c.me;
-    final isHost = room.hostId == myId;
-    final myTurn = game?.activePlayerId == myId;
-
-    return ListView(padding: const EdgeInsets.all(16), children: [
-      Text(
-        'Estado: ${room.state}'
-        '${game != null ? '  ·  ${game.phase ?? ''} día ${game.day ?? '-'}' : ''}',
-        style: Theme.of(context).textTheme.titleMedium,
+  Future<void> _confirmLeave(BuildContext context) async {
+    final inGame = c.room?.state == 'started' && c.room?.game?.winner == null;
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('¿Salir de la partida?'),
+        content: Text(inGame
+            ? 'Los demás verán que te has desconectado y tendrán que votar para seguir sin ti.'
+            : 'Saldrás de la sala.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Cancelar')),
+          FilledButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Salir')),
+        ],
       ),
-      if (game != null)
-        Text('Turno de: ${room.player(game.activePlayerId)?.username ?? '-'}'
-            ' (${game.turnStep ?? '-'})'),
-      const SizedBox(height: 12),
-      for (final p in room.players)
-        ListTile(
-          dense: true,
-          leading: Icon(
-            Icons.circle,
-            size: 14,
-            color: p.eliminated
-                ? Colors.grey
-                : (p.connected ? Colors.greenAccent : Colors.redAccent),
-          ),
-          title: Text('${p.username}${p.id == myId ? ' (tú)' : ''}'
-              '${p.id == room.hostId ? ' ★' : ''}'),
-          subtitle: Text(p.eliminated
-              ? 'Eliminado${p.revealedRole != null ? ' · ${p.revealedRole}' : ''}'
-              : (p.connected ? 'oro ${p.gold} · cartas ${p.handCount}' : 'desconectado')),
-        ),
-      const Divider(),
-      if (room.state == 'lobby' && isHost)
-        FilledButton(
-          onPressed: () async => _report(context, await c.startCountdown()),
-          child: Text('Empezar (mín. ${room.minPlayers ?? '?'} jugadores)'),
-        ),
-      if (room.state == 'tutorial')
-        OutlinedButton(
-          onPressed: () async => _report(context, await c.skipTutorial()),
-          child: const Text('Saltar tutorial'),
-        ),
-      if (room.state == 'started' && me != null) ...[
-        Text('Tu rol: ${me.role ?? '?'}', style: Theme.of(context).textTheme.titleMedium),
-        Wrap(spacing: 8, children: [
-          for (var i = 0; i < me.hand.length; i++)
-            ActionChip(
-              label: Text(me.hand[i]),
-              onPressed: myTurn ? () => _play(context, i, room) : null,
-            ),
-        ]),
-        const SizedBox(height: 8),
-        OutlinedButton(
-          onPressed: () async => _report(context, await c.acknowledgeRole()),
-          child: const Text('Entendido (rol)'),
-        ),
-        if (myTurn)
-          FilledButton(
-            onPressed: () async => _report(context, await c.endTurn()),
-            child: const Text('Terminar turno'),
-          ),
-        if (room.anyDisconnected)
-          TextButton(
-            onPressed: () async => _report(context, await c.voteKickDisconnected()),
-            child: const Text('Votar expulsión del jugador desconectado'),
-          ),
-      ],
-      if (c.gameLog.isNotEmpty) ...[
-        const Divider(),
-        Text('Registro', style: Theme.of(context).textTheme.titleSmall),
-        for (final line in c.gameLog.reversed.take(8)) Text('• $line'),
-      ],
-    ]);
+    );
+    if (ok == true) await c.leaveRoom();
+  }
+
+  Widget _loading() => const Center(child: CircularProgressIndicator());
+
+  Widget _byState(RoomState room) {
+    final game = room.game;
+    if (room.state == 'started' && game != null) {
+      final winner = game.winner;
+      if (winner != null) return GameOverView(c: c, room: room, winner: winner);
+      return GameView(c: c, room: room, game: game);
+    }
+    return LobbyView(c: c, room: room);
   }
 }

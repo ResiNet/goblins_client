@@ -1,6 +1,8 @@
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../game/game_controller.dart';
+import '../qr/qr_scan_page.dart';
 import '../transport/game_transport.dart';
 
 class HomePage extends StatefulWidget {
@@ -16,6 +18,12 @@ class _HomePageState extends State<HomePage> {
   String? _error;
   bool _busy = false;
 
+  @override
+  void initState() {
+    super.initState();
+    _name.text = widget.controller.lastUsername ?? ''; // recuerda tu último nombre
+  }
+
   Future<void> _run(Future<String?> Function() action) async {
     setState(() {
       _busy = true;
@@ -27,6 +35,30 @@ class _HomePageState extends State<HomePage> {
       _busy = false;
       _error = err;
     });
+  }
+
+  /// El escáner solo existe en Android/iOS (no en Windows ni web).
+  bool get _canScan =>
+      !kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
+
+  Future<void> _scanQr() async {
+    final code = await Navigator.push<String>(
+      context,
+      MaterialPageRoute(builder: (_) => const QrScanPage()),
+    );
+    if (code == null || !mounted) return;
+    _code.text = code;
+    final name = _name.text.trim();
+    if (name.isEmpty) {
+      setState(() => _error = null);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Código $code detectado. Escribe tu nombre y pulsa Unirse.')),
+      );
+    } else {
+      await _run(() => widget.controller.joinRoom(name, code));
+    }
   }
 
   @override
@@ -77,6 +109,14 @@ class _HomePageState extends State<HomePage> {
                 : null,
             child: const Text('Unirse'),
           ),
+          if (_canScan) ...[
+            const SizedBox(height: 12),
+            FilledButton.tonalIcon(
+              onPressed: online && !_busy ? _scanQr : null,
+              icon: const Icon(Icons.qr_code_scanner),
+              label: const Text('Escanear QR de la TV'),
+            ),
+          ],
           if (_error != null)
             Padding(
               padding: const EdgeInsets.only(top: 16),
