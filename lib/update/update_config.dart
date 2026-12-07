@@ -5,7 +5,7 @@
 /// Si pones TU_USUARIO en la URL, las actualizaciones quedan desactivadas.
 abstract final class UpdateConfig {
   static const versionUrl =
-      'https://raw.githubusercontent.com/ResiNet/goblins_client/main/version.json';
+      'https://raw.githubusercontent.com/ResiNet/goblins_client/refs/heads/main/version.json';
 
   static bool get enabled => !versionUrl.contains('TU_USUARIO');
 }
