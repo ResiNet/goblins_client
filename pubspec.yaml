@@ -1,0 +1,43 @@
+name: goblins_client
+description: Cliente móvil (iOS/Android) para Goblin's Gambit con reconexión automática.
+publish_to: "none"
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+  socket_io_client: ^3.0.0        # Socket.IO v4 (necesita onAny, disponible desde 2.x)
+  flutter_secure_storage: ^9.2.0  # guarda code + playerId para poder reentrar
+  connectivity_plus: ">=6.0.0"    # detecta vuelta de red para reconectar al instante
+  mobile_scanner: ^7.5.0
+  package_info_plus: ^9.0.1
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/cards/
+    - assets/avatars/
+    - assets/roles/
+    - assets/coins/
+    - assets/ui/
+    - assets/backgrounds/
+    - assets/data/
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#10150F"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  remove_alpha_ios: true

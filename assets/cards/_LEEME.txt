@@ -1,0 +1,3 @@
+Coloca aquí las imágenes (png/webp/jpg). Los nombres esperados están documentados
+en lib/assets/game_assets.dart. Si un archivo falta, la app usa un sustituto.
+Usa solo imágenes propias o con licencia/permiso de los creadores del juego.

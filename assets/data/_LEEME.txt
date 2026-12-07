@@ -1,0 +1,3 @@
+trivia.json: lista de preguntas propias {q, options[], answer (índice)}.
+La trivia de noche del juego original no se copia: pon aquí tus preguntas.
+La app envía al servidor si TU respuesta fue correcta; nunca envía "correcta" sin responder.

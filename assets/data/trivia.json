@@ -1,0 +1,1257 @@
+[
+  {
+    "q": "¿Cuál es la capital de España?",
+    "options": ["Barcelona", "Madrid", "Valencia"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra Egipto?",
+    "options": ["Asia", "África", "Europa"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos planetas tiene el sistema solar?",
+    "options": ["7", "8", "9"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "options": ["Lope de Vega", "Miguel de Cervantes", "Federico García Lorca"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el río más largo del mundo?",
+    "options": ["Nilo", "Amazonas", "Yangtsé"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año llegó Cristóbal Colón a América?",
+    "options": ["1490", "1492", "1500"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el animal terrestre más rápido?",
+    "options": ["León", "Guepardo", "Caballo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué gas es esencial para la respiración humana?",
+    "options": ["Dióxido de carbono", "Oxígeno", "Nitrógeno"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la montaña más alta del mundo?",
+    "options": ["K2", "Everest", "Kilimanjaro"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién pintó la Mona Lisa?",
+    "options": ["Miguel Ángel", "Leonardo da Vinci", "Pablo Picasso"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos lados tiene un hexágono?",
+    "options": ["5", "6", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de México?",
+    "options": ["Guadalajara", "Ciudad de México", "Monterrey"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta es conocido como el Planeta Rojo?",
+    "options": ["Venus", "Marte", "Júpiter"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué país se originaron los Juegos Olímpicos?",
+    "options": ["Italia", "Grecia", "Egipto"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el océano más grande del mundo?",
+    "options": ["Atlántico", "Pacífico", "Índico"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién descubrió la penicilina?",
+    "options": ["Marie Curie", "Alexander Fleming", "Louis Pasteur"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos continentes hay en el mundo?",
+    "options": ["5", "7", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el metal más ligero?",
+    "options": ["Aluminio", "Litio", "Hierro"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se encuentra la Torre Eiffel?",
+    "options": ["Londres", "París", "Roma"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué instrumento musical tiene 88 teclas?",
+    "options": ["Guitarra", "Piano", "Violín"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Argentina?",
+    "options": ["Córdoba", "Buenos Aires", "Rosario"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el primer hombre en pisar la Luna?",
+    "options": ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos huesos tiene el cuerpo humano adulto aproximadamente?",
+    "options": ["186", "206", "300"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país más grande del mundo por superficie?",
+    "options": ["Canadá", "Rusia", "China"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué vitamina se obtiene principalmente del sol?",
+    "options": ["Vitamina C", "Vitamina D", "Vitamina A"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año comenzó la Segunda Guerra Mundial?",
+    "options": ["1935", "1939", "1941"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el desierto más grande del mundo?",
+    "options": ["Gobi", "Sahara", "Atacama"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Cien años de soledad'?",
+    "options": ["Mario Vargas Llosa", "Gabriel García Márquez", "Julio Cortázar"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos jugadores hay en un equipo de fútbol en el campo?",
+    "options": ["10", "11", "12"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Japón?",
+    "options": ["Osaka", "Tokio", "Kioto"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal es el símbolo de la paz?",
+    "options": ["Águila", "Paloma", "León"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué país se encuentra la Gran Muralla?",
+    "options": ["Japón", "China", "Corea"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el elemento químico con el símbolo O?",
+    "options": ["Oro", "Oxígeno", "Osmio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién inventó la bombilla eléctrica?",
+    "options": ["Nikola Tesla", "Thomas Edison", "Alexander Graham Bell"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos minutos tiene una hora?",
+    "options": ["50", "60", "100"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Italia?",
+    "options": ["Milán", "Roma", "Nápoles"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta está más cerca del Sol?",
+    "options": ["Venus", "Mercurio", "Tierra"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se usa una raqueta y un volante?",
+    "options": ["Tenis", "Bádminton", "Squash"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el idioma más hablado del mundo por número de hablantes nativos?",
+    "options": ["Inglés", "Chino mandarín", "Español"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién pintó 'La noche estrellada'?",
+    "options": ["Claude Monet", "Vincent van Gogh", "Salvador Dalí"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos días tiene el mes de febrero en un año no bisiesto?",
+    "options": ["28", "29", "30"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuál es la capital de Colombia?",
+    "options": ["Medellín", "Bogotá", "Cali"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué gas forma la mayor parte de la atmósfera terrestre?",
+    "options": ["Oxígeno", "Nitrógeno", "Dióxido de carbono"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se disolvió la Unión Soviética?",
+    "options": ["1989", "1991", "1993"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el mamífero más grande del mundo?",
+    "options": ["Elefante", "Ballena azul", "Jirafa"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Romeo y Julieta'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Jane Austen"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos colores tiene el arcoíris tradicionalmente?",
+    "options": ["6", "7", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Perú?",
+    "options": ["Cusco", "Lima", "Arequipa"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué científico formuló la teoría de la relatividad?",
+    "options": ["Isaac Newton", "Albert Einstein", "Galileo Galilei"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra el Amazonas?",
+    "options": ["África", "América del Sur", "Asia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del oro?",
+    "options": ["Ag", "Au", "Fe"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el primer presidente de Estados Unidos?",
+    "options": ["Abraham Lincoln", "George Washington", "Thomas Jefferson"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos lados tiene un triángulo?",
+    "options": ["2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Chile?",
+    "options": ["Valparaíso", "Santiago", "Concepción"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal pone los huevos más grandes?",
+    "options": ["Águila", "Avestruz", "Pingüino"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año cayó el Muro de Berlín?",
+    "options": ["1987", "1989", "1991"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el río que atraviesa Londres?",
+    "options": ["Sena", "Támesis", "Danubio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién compuso 'La Novena Sinfonía'?",
+    "options": ["Mozart", "Beethoven", "Bach"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos dientes tiene un adulto normalmente?",
+    "options": ["28", "32", "36"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Portugal?",
+    "options": ["Oporto", "Lisboa", "Coímbra"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta tiene anillos visibles?",
+    "options": ["Júpiter", "Saturno", "Urano"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se anota un 'try'?",
+    "options": ["Fútbol", "Rugby", "Baloncesto"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país con más población del mundo?",
+    "options": ["India", "China", "Estados Unidos"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién descubrió América según la historia tradicional europea?",
+    "options": ["Américo Vespucio", "Cristóbal Colón", "Fernando de Magallanes"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos segundos tiene un minuto?",
+    "options": ["50", "60", "100"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Ecuador?",
+    "options": ["Guayaquil", "Quito", "Cuenca"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué órgano del cuerpo humano bombea la sangre?",
+    "options": ["Pulmón", "Corazón", "Hígado"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se celebraron los primeros Juegos Olímpicos modernos?",
+    "options": ["París", "Atenas", "Londres"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el metal líquido a temperatura ambiente?",
+    "options": ["Plomo", "Mercurio", "Estaño"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'El Principito'?",
+    "options": ["Jules Verne", "Antoine de Saint-Exupéry", "Victor Hugo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos océanos hay en el mundo?",
+    "options": ["4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Venezuela?",
+    "options": ["Maracaibo", "Caracas", "Valencia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal es conocido por su memoria excepcional?",
+    "options": ["Perro", "Elefante", "Gato"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se inventó la World Wide Web aproximadamente?",
+    "options": ["1985", "1989", "1995"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el hueso más largo del cuerpo humano?",
+    "options": ["Tibia", "Fémur", "Húmero"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién pintó el techo de la Capilla Sixtina?",
+    "options": ["Rafael", "Miguel Ángel", "Leonardo da Vinci"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos jugadores hay en un equipo de baloncesto en la cancha?",
+    "options": ["4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Uruguay?",
+    "options": ["Punta del Este", "Montevideo", "Salto"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué estrella es el centro de nuestro sistema solar?",
+    "options": ["Sirio", "El Sol", "Polaris"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué país se encuentra el Machu Picchu?",
+    "options": ["Bolivia", "Perú", "Ecuador"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el proceso por el cual las plantas fabrican su alimento?",
+    "options": ["Respiración", "Fotosíntesis", "Digestión"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el líder de la Revolución Cubana?",
+    "options": ["Che Guevara", "Fidel Castro", "Raúl Castro"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos planetas enanos oficiales reconoce la UAI actualmente (incluyendo Plutón)?",
+    "options": ["3", "5", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Bolivia?",
+    "options": ["La Paz", "Sucre", "Santa Cruz"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué instrumento se usa para medir la temperatura?",
+    "options": ["Barómetro", "Termómetro", "Higrómetro"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se firmó la Declaración de Independencia de Estados Unidos?",
+    "options": ["1774", "1776", "1783"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el ave más rápida en vuelo en picado?",
+    "options": ["Águila", "Halcón peregrino", "Cóndor"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'La casa de Bernarda Alba'?",
+    "options": ["Antonio Machado", "Federico García Lorca", "Miguel Hernández"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos colores primarios hay en la pintura tradicional?",
+    "options": ["2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Paraguay?",
+    "options": ["Ciudad del Este", "Asunción", "Encarnación"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué sustancia da el color verde a las plantas?",
+    "options": ["Caroteno", "Clorofila", "Xantofila"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se encuentra el Coliseo?",
+    "options": ["Atenas", "Roma", "Florencia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país más pequeño del mundo?",
+    "options": ["Mónaco", "Vaticano", "San Marino"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién formuló las leyes del movimiento?",
+    "options": ["Galileo", "Isaac Newton", "Kepler"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántas cuerdas tiene una guitarra clásica estándar?",
+    "options": ["4", "6", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Panamá?",
+    "options": ["Colón", "Ciudad de Panamá", "David"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal es el único mamífero capaz de volar realmente?",
+    "options": ["Ardilla voladora", "Murciélago", "Pterosaurio"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo el primer alunizaje tripulado?",
+    "options": ["1967", "1969", "1971"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el río más largo de Europa?",
+    "options": ["Danubio", "Volga", "Rin"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién es considerado el padre de la computación moderna?",
+    "options": ["Bill Gates", "Alan Turing", "Steve Jobs"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos años tiene un siglo?",
+    "options": ["10", "100", "1000"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Costa Rica?",
+    "options": ["Limón", "San José", "Alajuela"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta es conocido por sus grandes manchas rojas?",
+    "options": ["Saturno", "Júpiter", "Neptuno"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se utiliza un puck?",
+    "options": ["Hockey sobre hierba", "Hockey sobre hielo", "Lacrosse"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el elemento más abundante en el universo?",
+    "options": ["Oxígeno", "Hidrógeno", "Helio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Hamlet'?",
+    "options": ["Christopher Marlowe", "William Shakespeare", "John Milton"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos meses tienen 31 días?",
+    "options": ["6", "7", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Guatemala?",
+    "options": ["Antigua", "Ciudad de Guatemala", "Quetzaltenango"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué órgano filtra la sangre y produce orina?",
+    "options": ["Hígado", "Riñón", "Bazo"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra Australia?",
+    "options": ["Asia", "Oceanía", "África"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del hierro?",
+    "options": ["Ir", "Fe", "Hg"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el primer emperador de Roma?",
+    "options": ["Julio César", "Augusto", "Nerón"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos jugadores forman un equipo de voleibol en la cancha?",
+    "options": ["5", "6", "7"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de El Salvador?",
+    "options": ["Santa Ana", "San Salvador", "San Miguel"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal tiene la lengua más larga en relación a su cuerpo?",
+    "options": ["Jirafa", "Camaleón", "Hormiguero"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se independizó México de España?",
+    "options": ["1810", "1821", "1836"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la montaña más alta de América?",
+    "options": ["Aconcagua", "Denali", "Pico Bolívar"],
+    "answer": 0
+  },
+  {
+    "q": "¿Quién inventó el teléfono?",
+    "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos lados tiene un octógono?",
+    "options": ["6", "8", "10"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Honduras?",
+    "options": ["San Pedro Sula", "Tegucigalpa", "La Ceiba"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué gas usan las plantas durante la fotosíntesis?",
+    "options": ["Oxígeno", "Dióxido de carbono", "Nitrógeno"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se encuentra la Estatua de la Libertad?",
+    "options": ["Washington D.C.", "Nueva York", "Boston"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país con forma de bota?",
+    "options": ["Grecia", "Italia", "España"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Los miserables'?",
+    "options": ["Alexandre Dumas", "Victor Hugo", "Émile Zola"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos años tiene una década?",
+    "options": ["5", "10", "20"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Nicaragua?",
+    "options": ["León", "Managua", "Granada"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta es el más grande del sistema solar?",
+    "options": ["Saturno", "Júpiter", "Neptuno"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se utiliza una red y una pelota amarilla pequeña?",
+    "options": ["Squash", "Tenis de mesa", "Bádminton"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el mineral más duro de la escala de Mohs?",
+    "options": ["Cuarzo", "Diamante", "Topacio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el autor de 'El ingenioso hidalgo Don Quijote de la Mancha'?",
+    "options": ["Garcilaso de la Vega", "Miguel de Cervantes", "Francisco de Quevedo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos días tiene un año bisiesto?",
+    "options": ["365", "366", "367"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de la República Dominicana?",
+    "options": ["Santiago", "Santo Domingo", "Puerto Plata"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal es el más grande que ha existido en la Tierra?",
+    "options": ["Dinosaurio T-Rex", "Ballena azul", "Tiburón ballena"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año terminó la Primera Guerra Mundial?",
+    "options": ["1917", "1918", "1919"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el lago más profundo del mundo?",
+    "options": ["Lago Superior", "Lago Baikal", "Lago Victoria"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién compuso 'Las cuatro estaciones'?",
+    "options": ["Bach", "Vivaldi", "Mozart"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántas patas tiene una araña?",
+    "options": ["6", "8", "10"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Cuba?",
+    "options": ["Santiago de Cuba", "La Habana", "Camagüey"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué vitamina ayuda a la coagulación de la sangre?",
+    "options": ["Vitamina C", "Vitamina K", "Vitamina B12"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué país nació Pablo Picasso?",
+    "options": ["Francia", "España", "Italia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el desierto más seco del mundo?",
+    "options": ["Sahara", "Atacama", "Gobi"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién descubrió la gravedad según la leyenda de la manzana?",
+    "options": ["Galileo", "Isaac Newton", "Einstein"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos jugadores hay en un equipo de béisbol en el campo?",
+    "options": ["8", "9", "10"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Puerto Rico?",
+    "options": ["Ponce", "San Juan", "Mayagüez"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué gas es el principal componente del aire que respiramos?",
+    "options": ["Oxígeno", "Nitrógeno", "Argón"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra el desierto del Sahara?",
+    "options": ["Asia", "África", "Australia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del sodio?",
+    "options": ["So", "Na", "S"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Rayuela'?",
+    "options": ["Jorge Luis Borges", "Julio Cortázar", "Ernesto Sábato"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos grados tiene un círculo completo?",
+    "options": ["180", "360", "90"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Haití?",
+    "options": ["Cap-Haïtien", "Puerto Príncipe", "Jacmel"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal es conocido como el 'rey de la selva'?",
+    "options": ["Tigre", "León", "Elefante"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se fundó la ONU?",
+    "options": ["1943", "1945", "1948"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el océano más pequeño del mundo?",
+    "options": ["Índico", "Ártico", "Antártico"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién inventó la imprenta de tipos móviles en Europa?",
+    "options": ["Leonardo da Vinci", "Johannes Gutenberg", "Galileo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos sentidos principales tiene el ser humano tradicionalmente?",
+    "options": ["4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Jamaica?",
+    "options": ["Montego Bay", "Kingston", "Ocho Ríos"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué planeta es el más cercano a la Tierra?",
+    "options": ["Marte", "Venus", "Mercurio"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se juega con un balón ovalado?",
+    "options": ["Fútbol", "Rugby", "Baloncesto"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el metal más precioso tradicionalmente?",
+    "options": ["Plata", "Oro", "Platino"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el autor de 'Cien años de soledad'?",
+    "options": ["Isabel Allende", "Gabriel García Márquez", "Mario Vargas Llosa"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos años tiene un milenio?",
+    "options": ["100", "1000", "10000"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Trinidad y Tobago?",
+    "options": ["San Fernando", "Puerto España", "Scarborough"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué órgano es responsable del sentido del olfato?",
+    "options": ["Lengua", "Nariz", "Oído"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué país se encuentra la ciudad de Petra?",
+    "options": ["Egipto", "Jordania", "Siria"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el proceso de conversión de líquido a gas?",
+    "options": ["Condensación", "Evaporación", "Sublimación"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el primer humano en el espacio?",
+    "options": ["Neil Armstrong", "Yuri Gagarin", "John Glenn"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántas cuerdas tiene un violín?",
+    "options": ["3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Barbados?",
+    "options": ["Speightstown", "Bridgetown", "Holetown"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué animal produce la miel?",
+    "options": ["Avispa", "Abeja", "Hormiga"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se inventó el avión por los hermanos Wright?",
+    "options": ["1901", "1903", "1905"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país más poblado de África?",
+    "options": ["Egipto", "Nigeria", "Etiopía"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'La Odisea'?",
+    "options": ["Sófocles", "Homero", "Virgilio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos lados tiene un pentágono?",
+    "options": ["4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Bahamas?",
+    "options": ["Freeport", "Nasáu", "Marsh Harbour"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué sustancia es conocida como H2O?",
+    "options": ["Peróxido de hidrógeno", "Agua", "Ácido clorhídrico"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra el río Nilo?",
+    "options": ["Asia", "África", "Europa"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del carbono?",
+    "options": ["Ca", "C", "Co"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién pintó 'Guernica'?",
+    "options": ["Salvador Dalí", "Pablo Picasso", "Joan Miró"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos minutos hay en un día?",
+    "options": ["1440", "1000", "1200"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuál es la capital de Antigua y Barbuda?",
+    "options": ["Saint John's", "Codrington", "All Saints"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué planeta tiene el día más largo?",
+    "options": ["Mercurio", "Venus", "Marte"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se utiliza un bate y una pelota?",
+    "options": ["Golf", "Béisbol", "Tenis"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el animal nacional de Australia?",
+    "options": ["Koala", "Canguro", "Emú"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el autor de 'El principito'?",
+    "options": ["Jules Verne", "Antoine de Saint-Exupéry", "Albert Camus"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos elementos hay en la tabla periódica aproximadamente?",
+    "options": ["92", "118", "100"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Granada?",
+    "options": ["St. George's", "Gouyave", "Grenville"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué órgano produce la insulina?",
+    "options": ["Hígado", "Páncreas", "Riñón"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo la Revolución Francesa?",
+    "options": ["1776", "1789", "1799"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el punto más alto de África?",
+    "options": ["Monte Kenia", "Kilimanjaro", "Monte Camerún"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién inventó la radio?",
+    "options": ["Thomas Edison", "Guglielmo Marconi", "Nikola Tesla"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántas alas tiene una mariposa?",
+    "options": ["2", "4", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Santa Lucía?",
+    "options": ["Castries", "Vieux Fort", "Soufrière"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué gas causa el efecto invernadero principalmente?",
+    "options": ["Oxígeno", "Dióxido de carbono", "Nitrógeno"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se encuentra el Big Ben?",
+    "options": ["París", "Londres", "Edimburgo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país con más islas del mundo?",
+    "options": ["Indonesia", "Suecia", "Filipinas"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Don Juan Tenorio'?",
+    "options": ["Lope de Vega", "José Zorrilla", "Tirso de Molina"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos dedos tiene normalmente una mano humana?",
+    "options": ["4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de San Vicente y las Granadinas?",
+    "options": ["Kingstown", "Georgetown", "Barrouallie"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué animal es el más venenoso del mundo?",
+    "options": ["Cobra", "Medusa caja", "Serpiente de cascabel"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo el primer vuelo de los hermanos Wright?",
+    "options": ["1900", "1903", "1908"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el río más caudaloso del mundo?",
+    "options": ["Nilo", "Amazonas", "Congo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el primer rey de España de la dinastía Borbón?",
+    "options": ["Felipe IV", "Felipe V", "Carlos III"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos huesos tiene un bebé al nacer aproximadamente?",
+    "options": ["206", "300", "270"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Dominica?",
+    "options": ["Roseau", "Portsmouth", "Marigot"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué planeta es conocido como el gemelo de la Tierra?",
+    "options": ["Marte", "Venus", "Mercurio"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué deporte se utiliza un disco volador?",
+    "options": ["Ultimate", "Frisbee golf", "Ambos"],
+    "answer": 2
+  },
+  {
+    "q": "¿Cuál es el elemento químico más ligero?",
+    "options": ["Helio", "Hidrógeno", "Litio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'La Celestina'?",
+    "options": ["Fernando de Rojas", "Garcilaso de la Vega", "Juan Ruiz"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuántos planetas interiores hay en el sistema solar?",
+    "options": ["3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de San Cristóbal y Nieves?",
+    "options": ["Basseterre", "Charlestown", "Newcastle"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué animal duerme de pie?",
+    "options": ["Vaca", "Caballo", "Elefante"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo la Revolución Rusa?",
+    "options": ["1915", "1917", "1919"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país más grande de Sudamérica?",
+    "options": ["Argentina", "Brasil", "Colombia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién inventó el microscopio?",
+    "options": ["Antonie van Leeuwenhoek", "Robert Hooke", "Galileo"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuántas notas musicales hay en una escala diatónica?",
+    "options": ["6", "7", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de San Martín (parte francesa)?",
+    "options": ["Marigot", "Philipsburg", "Grand Case"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué sustancia es conocida como la 'molécula de la vida'?",
+    "options": ["Proteína", "ADN", "Glucosa"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra el monte Everest?",
+    "options": ["Europa", "Asia", "África"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del potasio?",
+    "options": ["P", "K", "Po"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el autor de 'El Lazarillo de Tormes'?",
+    "options": ["Anónimo", "Cervantes", "Quevedo"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuántos segundos hay en una hora?",
+    "options": ["3600", "3000", "4000"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuál es la capital de Anguila?",
+    "options": ["The Valley", "Blowing Point", "Sandy Ground"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué animal es el más inteligente después del ser humano según algunos estudios?",
+    "options": ["Delfín", "Chimpancé", "Elefante"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo la independencia de Estados Unidos?",
+    "options": ["1774", "1776", "1783"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el lago más grande de América del Sur?",
+    "options": ["Lago Titicaca", "Lago Maracaibo", "Lago Buenos Aires"],
+    "answer": 0
+  },
+  {
+    "q": "¿Quién compuso la ópera 'Carmen'?",
+    "options": ["Verdi", "Bizet", "Puccini"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántas vértebras tiene la columna vertebral humana aproximadamente?",
+    "options": ["24", "33", "26"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de Montserrat?",
+    "options": ["Plymouth", "Brades", "Salem"],
+    "answer": 1
+  },
+  {
+    "q": "¿Qué gas se usa en los globos aerostáticos para flotar?",
+    "options": ["Oxígeno", "Helio", "Nitrógeno"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué ciudad se encuentra el museo del Louvre?",
+    "options": ["Londres", "París", "Madrid"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país más densamente poblado del mundo?",
+    "options": ["India", "Mónaco", "Singapur"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'La Divina Comedia'?",
+    "options": ["Petrarca", "Dante Alighieri", "Boccaccio"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos colores tiene la bandera de España?",
+    "options": ["2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de las Islas Caimán?",
+    "options": ["George Town", "West Bay", "Bodden Town"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué animal es el más rápido en el agua?",
+    "options": ["Delfín", "Pez vela", "Tiburón"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo la caída de Constantinopla?",
+    "options": ["1450", "1453", "1460"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el volcán más alto del mundo?",
+    "options": ["Kilimanjaro", "Ojos del Salado", "Mauna Kea"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién inventó la máquina de vapor moderna?",
+    "options": ["James Watt", "Thomas Newcomen", "George Stephenson"],
+    "answer": 0
+  },
+  {
+    "q": "¿Cuántas patas tiene un insecto?",
+    "options": ["4", "6", "8"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de las Islas Vírgenes Británicas?",
+    "options": ["Road Town", "Spanish Town", "The Valley"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué órgano es el más grande del cuerpo humano?",
+    "options": ["Hígado", "Piel", "Intestino"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué continente se encuentra el desierto de Gobi?",
+    "options": ["África", "Asia", "Australia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el símbolo químico del cobre?",
+    "options": ["Co", "Cu", "Cr"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién fue el autor de 'El Quijote'?",
+    "options": ["Lope de Vega", "Miguel de Cervantes", "Francisco de Quevedo"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos planetas exteriores hay en el sistema solar?",
+    "options": ["3", "4", "5"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es la capital de las Islas Turcas y Caicos?",
+    "options": ["Cockburn Town", "Providenciales", "Grand Turk"],
+    "answer": 0
+  },
+  {
+    "q": "¿Qué animal es el más pesado de la Tierra actualmente?",
+    "options": ["Elefante africano", "Ballena azul", "Rinoceronte"],
+    "answer": 1
+  },
+  {
+    "q": "¿En qué año se produjo la Revolución Industrial aproximadamente?",
+    "options": ["1650", "1750", "1850"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuál es el país con más volcanes activos?",
+    "options": ["Japón", "Indonesia", "Islandia"],
+    "answer": 1
+  },
+  {
+    "q": "¿Quién escribió 'Pedro Páramo'?",
+    "options": ["Carlos Fuentes", "Juan Rulfo", "Octavio Paz"],
+    "answer": 1
+  },
+  {
+    "q": "¿Cuántos días tiene el año en el calendario gregoriano no bisiesto?",
+    "options": ["364", "365", "366"],
+    "answer": 1
+  }
+]

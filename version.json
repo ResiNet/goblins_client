@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "build": 1,
+  "apkUrl": "https://github.com/ResiNet/goblins_client/releases/latest/download/app-release.apk",
+  "notes": "1.1.0.",
+  "force": false,
+  "minBuild": 2
+}
