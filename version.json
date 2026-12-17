@@ -2,7 +2,7 @@
   "version": "1.2.0",
   "build": 4,
   "apkUrl": "https://github.com/ResiNet/goblins_client/releases/latest/download/app-release.apk",
-  "notes": "1.2.0",
+  "notes": "• Nueva pantalla de partida: mano siempre visible, turno fijo arriba y jugar cartas tocando al objetivo\n• Escáner de QR de la TV, avatares y cartas con imágenes\n• Pantalla siempre encendida en partida, coste real de Acusar y marcas privadas\n• Ajustes con búsqueda de actualizaciones y modo diagnóstico",
   "force": true,
   "minBuild": 4
 }
