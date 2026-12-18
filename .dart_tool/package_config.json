@@ -45,7 +45,7 @@
     },
     {
       "name": "connectivity_plus",
-      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/connectivity_plus-7.3.2",
+      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/connectivity_plus-7.3.1",
       "packageUri": "lib/",
       "languageVersion": "3.2"
     },
@@ -69,9 +69,9 @@
     },
     {
       "name": "dbus",
-      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/dbus-0.8.1",
+      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/dbus-0.7.15",
       "packageUri": "lib/",
-      "languageVersion": "3.0"
+      "languageVersion": "2.17"
     },
     {
       "name": "fake_async",
@@ -267,9 +267,9 @@
     },
     {
       "name": "nm",
-      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/nm-0.6.0",
+      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/nm-0.5.0",
       "packageUri": "lib/",
-      "languageVersion": "3.0"
+      "languageVersion": "2.12"
     },
     {
       "name": "objective_c",
@@ -486,6 +486,18 @@
       "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/vm_service-15.4.0",
       "packageUri": "lib/",
       "languageVersion": "3.5"
+    },
+    {
+      "name": "wakelock_plus",
+      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/wakelock_plus-1.5.2",
+      "packageUri": "lib/",
+      "languageVersion": "3.10"
+    },
+    {
+      "name": "wakelock_plus_platform_interface",
+      "rootUri": "file:///C:/Users/Hdest/AppData/Local/Pub/Cache/hosted/pub.dev/wakelock_plus_platform_interface-1.7.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.12"
     },
     {
       "name": "web",
